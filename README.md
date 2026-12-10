@@ -1,36 +1,64 @@
-# Hola, mi nombre es Lautaro Bautista
 <div align="center">
-  <img src="./lautaro_github_profile.jpeg" width="50%" alt="Mi imagen de perfil">
+
+<img src="./lautaro_github_profile.jpeg" width="170" alt="Foto de Lautaro Bautista">
+
+# Hola, soy Lautaro 👋
+
+**Estudiante de Ingeniería en Sistemas de Información · UTN FRC**
+
+Java · Spring Boot · React · Córdoba, Argentina 🇦🇷
+
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Lautaro_Bautista-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/lautaro-gabriel-bautista-a24b90227/)
+[![GitHub](https://img.shields.io/badge/GitHub-LautaroDevAR-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/LautaroDevAR)
+
 </div>
 
-## Sobre mí
-Proximamente...
+---
 
-## 🛠️ Mi Stack Tecnológico
+## 👨‍💻 Sobre mí
 
-### 🚀 Lenguajes de Programación
-![Python](https://img.shields.io/badge/Python-Estudiante_UTN-3776AB?style=for-the-badge&logo=python&logoColor=lightblue)
-![Java](https://img.shields.io/badge/Java-Estudiante_UTN-%23ED8B00?style=for-the-badge&logo=openjdk&logoColor=orange)
-![JavaScript](https://img.shields.io/badge/JavaScript-En_Aprendizaje-F7DF1E?style=for-the-badge&logo=javascript&logoColor=yellow)
+¡Hola! Soy estudiante de Ingeniería en Sistemas de Información en la UTN de Córdoba.
+Me gusta entender cómo funcionan las cosas por dentro, y programar es la mejor forma que encontré de hacerlo.
 
-### 💻 Entornos de Desarrollo (IDEs)
-![VS Code](https://img.shields.io/badge/Visual%20Studio%20Code-0078d7.svg?style=for-the-badge&logo=visual-studio-code&logoColor=white)
-![PyCharm](https://img.shields.io/badge/pycharm-fe315f?style=for-the-badge&logo=pycharm&logoColor=white)
-![IntelliJ IDEA](https://img.shields.io/badge/IntelliJ_IDEA-000000.svg?style=for-the-badge&logo=intellij-idea&logoColor=white)
+- ☕ Hoy estoy metido de lleno en **Java y Spring Boot**.
+- ⚛️ Me defiendo en el frontend con **React y TypeScript**.
+- 🌱 Estoy aprendiendo todo el tiempo y busco crecer trabajando en equipo, en proyectos con impacto real.
 
-### 🔧 Otras herramientas
-![Git](https://img.shields.io/badge/git-%23F05033.svg?style=for-the-badge&logo=git&logoColor=white)
-![GitHub](https://img.shields.io/badge/github-%23121011.svg?style=for-the-badge&logo=github&logoColor=white)
+## 🚀 Proyectos
 
-## 🎓 Educación 
-Soy estudiante en ingeniería de Sistemas de Información de:
+### 🩺 OncoView
 
-[![UTN FRC](https://img.shields.io/badge/UTN_FRC-Facultad_Regional_Córdoba-white?style=for-the-badge&logo=university&logoColor=black)](https://www.frc.utn.edu.ar/)
+Proyecto de seminario en equipo: un **CRM de seguimiento oncológico** pensado para Argentina.
+Lo desarrollamos con **Spec-Driven Development**, con foco en trazabilidad, seguridad y protección de datos de salud.
 
-Y tengo certificado en Python de:
+![Java](https://img.shields.io/badge/Java_21-ED8B00?style=flat-square&logo=openjdk&logoColor=white)
+![Spring Boot](https://img.shields.io/badge/Spring_Boot-6DB33F?style=flat-square&logo=springboot&logoColor=white)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white)
+![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB)
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
+![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
 
-[![UTN FRBA](https://img.shields.io/badge/UTN_FRBA-Facultad_Regional_de_Buenos_Aires-white?style=for-the-badge&logo=university&logoColor=black)](https://validator.centrodeelearning.com/validator/p7j4OgGmyZ)
+> 🔒 Repositorio privado.
 
-## Proyectos
-Proximamente...
+## 🛠️ Stack
 
+| | |
+|---|---|
+| **Lenguajes** | ![Java](https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white) ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white) ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white) ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black) |
+| **Backend** | ![Spring Boot](https://img.shields.io/badge/Spring_Boot-6DB33F?style=flat-square&logo=springboot&logoColor=white) ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white) |
+| **Frontend** | ![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB) ![Vite](https://img.shields.io/badge/Vite-646CFF?style=flat-square&logo=vite&logoColor=white) ![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=flat-square&logo=tailwindcss&logoColor=white) |
+| **Herramientas** | ![Git](https://img.shields.io/badge/Git-F05033?style=flat-square&logo=git&logoColor=white) ![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white) ![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white) |
+| **IDEs** | ![VS Code](https://img.shields.io/badge/VS_Code-0078D7?style=flat-square&logo=visualstudiocode&logoColor=white) ![IntelliJ IDEA](https://img.shields.io/badge/IntelliJ_IDEA-000000?style=flat-square&logo=intellijidea&logoColor=white) ![PyCharm](https://img.shields.io/badge/PyCharm-000000?style=flat-square&logo=pycharm&logoColor=white) |
+
+## 🎓 Educación
+
+- **Ingeniería en Sistemas de Información**, [UTN – Facultad Regional Córdoba](https://www.frc.utn.edu.ar/) (en curso)
+- **Diplomatura en Python**, UTN – Facultad Regional Buenos Aires · [ver certificado](https://validator.centrodeelearning.com/validator/p7j4OgGmyZ)
+
+---
+
+<div align="center">
+
+📫 ¿Charlamos? Escribime por [LinkedIn](https://www.linkedin.com/in/lautaro-gabriel-bautista-a24b90227/)
+
+</div>
