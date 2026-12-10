@@ -4,7 +4,9 @@
 
 # Hola, soy Lautaro 👋
 
-**Estudiante de Ingeniería en Sistemas de Información · UTN FRC**
+**Analista Desarrollador Universitario de Sistemas de Información**
+
+Estudiante de Ingeniería en Sistemas de Información · UTN FRC
 
 Java · Spring Boot · React · Córdoba, Argentina 🇦🇷
 
@@ -52,6 +54,7 @@ Lo desarrollamos con **Spec-Driven Development**, con foco en trazabilidad, segu
 
 ## 🎓 Educación
 
+- **Analista Desarrollador Universitario de Sistemas de Información**, UTN – Facultad Regional Córdoba
 - **Ingeniería en Sistemas de Información**, [UTN – Facultad Regional Córdoba](https://www.frc.utn.edu.ar/) (en curso)
 - **Diplomatura en Python**, UTN – Facultad Regional Buenos Aires · [ver certificado](https://validator.centrodeelearning.com/validator/p7j4OgGmyZ)
 
