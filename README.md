@@ -1,10 +1,10 @@
 <div align="center">
 
+<img src="./banner.png" alt="Lautaro Gabriel Bautista · Analista Desarrollador Universitario de Sistemas">
+
 <img src="./lautaro_github_profile.jpeg" width="170" alt="Foto de Lautaro Bautista">
 
 # Hola, soy Lautaro 👋
-
-**Analista Desarrollador Universitario de Sistemas de Información**
 
 Estudiante de Ingeniería en Sistemas de Información · UTN FRC
 
