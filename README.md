@@ -30,8 +30,9 @@ Me gusta entender cómo funcionan las cosas por dentro, y programar es la mejor 
 
 ### 🩺 OncoView
 
-Proyecto de seminario en equipo: un **CRM de seguimiento oncológico** pensado para Argentina.
-Lo desarrollamos con **Spec-Driven Development**, con foco en trazabilidad, seguridad y protección de datos de salud.
+**OncoView – Sistema de Gestión de Pacientes Oncológicos.** Proyecto del Seminario Integrador, desarrollado en equipo para el consultorio de un especialista en oncología.
+Centraliza la historia clínica ambulatoria para agilizar la atención en consulta: resúmenes asistidos por IA que el médico revisa y aprueba, derivaciones en PDF, exportación de la historia clínica y auditoría de cambios.
+Lo desarrollamos con **Scrum** y **Spec-Driven Development**, con foco en trazabilidad, seguridad y protección de datos de salud.
 
 ![Java](https://img.shields.io/badge/Java_21-ED8B00?style=flat-square&logo=openjdk&logoColor=white)
 ![Spring Boot](https://img.shields.io/badge/Spring_Boot-6DB33F?style=flat-square&logo=springboot&logoColor=white)
