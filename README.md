@@ -55,7 +55,7 @@ Lo desarrollamos con **Spec-Driven Development**, con foco en trazabilidad, segu
 ## 🎓 Educación
 
 - **Analista Desarrollador Universitario de Sistemas de Información**, UTN – Facultad Regional Córdoba · 2026
-- **Ingeniería en Sistemas de Información**, [UTN – Facultad Regional Córdoba](https://www.frc.utn.edu.ar/) (desde 2024 · 3.º año completo, sigo con 4.º en 2027)
+- **Ingeniería en Sistemas de Información**, [UTN – Facultad Regional Córdoba](https://www.frc.utn.edu.ar/) (cursando 4.º año)
 - **Diplomatura en Python**, UTN – Facultad Regional Buenos Aires · [ver certificado](https://validator.centrodeelearning.com/validator/p7j4OgGmyZ)
 
 ---
